@@ -1,0 +1,496 @@
+{
+    "navigation": {
+        "home": "Beranda",
+        "about": "Tentang",
+        "projects": "Proyek",
+        "experience": "Pengalaman",
+        "skills": "Keahlian",
+        "achievements": "Pencapaian",
+        "blog": "Blog",
+        "gallery": "Galeri",
+        "contact": "Kontak",
+        "resume": "Resume",
+        "tools": "Peralatan",
+        "menu": {
+            "achievements": "Pencapaian",
+            "achievementsDesc": "Sertifikasi, penghargaan, dan pencapaian",
+            "skills": "Keahlian",
+            "skillsDesc": "Teknologi dan alat yang saya gunakan",
+            "experience": "Pengalaman",
+            "experienceDesc": "Perjalanan profesional dan pertumbuhan saya",
+            "projects": "Proyek",
+            "projectsDesc": "Pameran semua karya saya",
+            "blog": "Blog",
+            "blogDesc": "Pemikiran dan eksplorasi teknis",
+            "gallery": "Galeri",
+            "galleryDesc": "Arsip visual media dan proyek"
+        },
+        "shortcuts": {
+            "volume1": "Volume I: Identitas",
+            "volume2": "Volume II: Urutan Profesional",
+            "volume3": "Volume III: Matriks Kompetensi",
+            "volume4": "Volume IV: Output Kreatif",
+            "preview": "Mode Pratinjau",
+            "idRef": "ID_REF"
+        }
+    },
+    "hero": {
+        "greeting": "Selamat datang di ruang digital saya",
+        "subtitle": "Mahasiswa Teknik Informatika • Junior Web Developer • Pengembang Sistem Cerdas",
+        "cta": {
+            "primary": "Jelajahi Proyek",
+            "secondary": "Hubungi Saya",
+            "exploreMore": "Jelajahi Lebih Lanjut"
+        },
+        "badge": "Terbuka untuk peluang",
+        "scroll": "Gulir ke Bawah",
+        "role": "Junior Web Developer & Informatics Student",
+        "description": "Membangun sistem web skalabel dan solusi cerdas di persimpangan <span class='text-primary font-semibold'>Modern Web</span>, <span class='text-secondary font-semibold'>Computer Vision</span>, dan <span class='text-accent font-semibold'>Solusi Digital</span>."
+    },
+    "about": {
+        "title": "Tentang Saya",
+        "subtitle": "Tech Explorer & Problem Solver",
+        "description": "Mahasiswa Teknik Informatika di UIN Sunan Gunung Djati Bandung (Penerima Beasiswa PBSB Kemenag RI) dan Junior Web Developer tersertifikasi BNSP. Berpengalaman dalam pengembangan web, computer vision, serta kepemimpinan organisasi sebagai Sekretaris Umum CSSMoRA UIN SGD.",
+        "stats": {
+            "experience": "Tahun Belajar",
+            "projects": "Proyek Selesai",
+            "certifications": "Sertifikasi",
+            "competitions": "Kompetisi"
+        },
+        "identity": "Tautan Identitas Dibuat",
+        "architecting": "Merancang",
+        "digitalReality": "Realitas Digital",
+        "leadIn": {
+            "label": "APA YANG SAYA LAKUKAN",
+            "tagline": "FOKUS INTI",
+            "headlineAI": "AI & Computer Vision Terapan.",
+            "headlineData": "Sistem Web Skalabel.",
+            "headlineSoftware": "Solusi Digital Tangguh",
+            "thesis": "Saya membangun sistem web yang handal dan <span class='text-primary italic font-serif-elegant font-normal'>solusi cerdas</span> yang memberikan dampak nyata bagi masyarakat dan organisasi.",
+            "scope": "Berfokus pada pengembangan aplikasi web terstruktur, sistem absensi berbasis computer vision, dan digitalisasi administrasi organisasi.",
+            "bridging": "Menghubungkan logika komputasi dan kebutuhan praktis.",
+            "integration": "Selain kode, saya merancang alur kerja komprehensif: basis data relasional, antarmuka responsif, dan dokumentasi sistem yang rapi.",
+            "signature": "Rio Alfian",
+            "role": "Junior Web Developer & Informatics Student",
+            "aboutMe": "Tentang Saya",
+            "scroll": "Scroll untuk Jelajah",
+            "shortStory": "Cerita Singkat Saya"
+        },
+        "coreEngineering": {
+            "label": "Rekayasa Inti",
+            "title": "<span class='text-primary italic font-serif font-light lowercase'>stack</span> yang Terbukti. <br /> <span class='italic font-serif font-light text-foreground'>hasil</span> yang Terukur.",
+            "p1": "Saya mengembangkan aplikasi web dan sistem cerdas menggunakan PHP, JavaScript, Next.js, serta Python dengan OpenCV & Flask untuk kebutuhan Computer Vision.",
+            "p2": "Berpengalaman membangun sistem arsip surat masuk/keluar untuk KPU Kota Bogor, aplikasi manajemen kas KasKita, dan kalkulator waris Islam SiWaris.",
+            "p3": "Didukung oleh sertifikasi kompetensi nasional BNSP sebagai Junior Web Developer serta sertifikasi profesional Dicoding (Machine Learning dan SQL).",
+            "gpa": "IPK Akademik",
+            "projects": "Proyek yang Dibangun",
+            "years": "Tahun Pengalaman"
+        },
+        "emergingResearch": {
+            "label": "Fase Eksplorasi",
+            "title": "RISET YANG MUNCUL <span class='italic font-serif font-light text-primary lowercase'>&</span> EKSPANSI",
+            "agentic": {
+                "title": "SISTEM AI AGENTIK",
+                "desc": "Menjelajahi agen otonom, orkestrasi multi-agen, dan kerangka kerja penalaran — memperluas fondasi AI terapan saya ke dalam sistem pengambilan keputusan mandiri."
+            },
+            "web3": {
+                "title": "WEB3 & BLOCKCHAIN",
+                "desc": "Membangun aplikasi terdesentralisasi dengan Solidity dan Hardhat. Saat ini sedang mengerjakan pengembangan smart contract melalui proyek-proyek seperti Web3 Guestbook DApp di Ethereum."
+            }
+        },
+        "profile": {
+            "title": "Membangun <br class='hidden lg:block' /> Solusi Digital <br /> Tempat <span class='text-primary italic font-serif font-light lowercase'>Inovasi</span> <br /> Bertemu Integritas.",
+            "narrativeLabel": "Narasi Inti",
+            "narrative": "Sebagai mahasiswa Teknik Informatika di UIN Sunan Gunung Djati Bandung dan Awardee Beasiswa PBSB Kemenag RI, saya memadukan kemampuan rekayasa perangkat lunak dengan kepemimpinan organisasi.",
+            "narrative2": "Menjabat sebagai Sekretaris Umum CSSMoRA UIN SGD Periode 2026/2027, saya memimpin transformasi tata kelola birokrasi dan arsip surat digital organisasi.",
+            "pillars": {
+                "reliable": {
+                    "title": "Robust by Design",
+                    "desc": "Direkayasa untuk keandalan di bawah skala dan tekanan operasional."
+                },
+                "optimized": {
+                    "title": "Siap Produksi",
+                    "desc": "Dari prototipe hingga deployment dengan disiplin rekayasa."
+                },
+                "maintainable": {
+                    "title": "Dirancang untuk Evolusi",
+                    "desc": "Didesain untuk tumbuh, beradaptasi, dan mempertahankan pengembangan sistem jangka panjang."
+                },
+                "evolvable": {
+                    "title": "Kecerdasan Berbasis Data",
+                    "desc": "Keputusan didukung oleh model, metrik, dan performa yang terukur."
+                }
+            }
+        },
+        "closing": {
+            "experience": {
+                "label": "LATAR BELAKANG",
+                "title1": "PENGALAMAN",
+                "title2": "UTAMA",
+                "viewMore": "Semua Pengalaman"
+            },
+            "projects": {
+                "label": "PORTOFOLIO",
+                "title1": "PROYEK",
+                "title2": "UNGGULAN",
+                "viewMore": "Semua Proyek"
+            },
+            "experiencesList": [
+                {
+                    "company": "CSSMoRA UIN Sunan Gunung Djati Bandung",
+                    "role": "SEKRETARIS UMUM (SECRETARY GENERAL)",
+                    "desc": "Memimpin kesekretariatan organisasi santri beasiswa Kemenag RI, mengelola birokrasi digital, arsip surat, dan koordinasi 4 departemen."
+                },
+                {
+                    "company": "Komisi Pemilihan Umum (KPU) Kota Bogor",
+                    "role": "WEB DEVELOPER INTERN",
+                    "desc": "Mengembangkan aplikasi web pengelolaan dan pengarsipan surat masuk dan keluar (ErcycleIT) menggunakan PHP dan database MySQL."
+                },
+                {
+                    "company": "Kementerian Agama RI & UIN SGD",
+                    "role": "PBSB SCHOLAR (TEKNIK INFORMATIKA)",
+                    "desc": "Penerima beasiswa penuh Program Beasiswa Santri Berprestasi menempuh pendidikan S1 Teknik Informatika di UIN Sunan Gunung Djati Bandung."
+                },
+                {
+                    "company": "Creative Media & Design",
+                    "role": "GRAPHIC & UI/UX DESIGNER",
+                    "desc": "Merancang identitas visual, branding logo 20th PBSB Vision Future, dan prototipe aplikasi mobile Sylcom UI/UX di Figma."
+                }
+            ],
+            "projectsList": [
+                {
+                    "title": "SiWaris - Solusi Pembagian Waris untuk Umat",
+                    "desc": "Kalkulator dan sistem pembagian hak waris Islam interaktif sesuai kaidah Faraidh secara akurat, transparan, dan mudah dipahami."
+                },
+                {
+                    "title": "ErcycleIT - Sistem Arsip Surat KPU Kota Bogor",
+                    "desc": "Sistem informasi pengelolaan arsip surat masuk dan keluar berbasis web dengan database relasional MySQL dan PHP."
+                },
+                {
+                    "title": "Intelligent Face Recognition Attendance System",
+                    "desc": "Sistem absensi cerdas berbasis Computer Vision real-time menggunakan Python, OpenCV, dan Flask."
+                },
+                {
+                    "title": "KasKita - Financial & Cash Management App",
+                    "desc": "Platform pencatatan keuangan dan manajemen kas modern fullstack dengan analitik pemasukan dan pengeluaran."
+                },
+                {
+                    "title": "Sistem Perpustakaan Berbasis QR Code",
+                    "desc": "Sistem sirkulasi dan katalog buku perpustakaan modern dengan pemindaian kartu anggota berbasis QR Code."
+                }
+            ],
+            "discoverMore": "Temukan Lebih Lanjut"
+        }
+    },
+    "projects": {
+        "title": "Proyek",
+        "subtitle": "Showcase karya kreatif dan teknis saya",
+        "search": "Cari proyek...",
+        "viewAll": "Lihat Semua Proyek",
+        "viewProject": "Lihat Proyek",
+        "liveDemo": "Demo Langsung",
+        "sourceCode": "Kode Sumber",
+        "techStack": "Tech Stack",
+        "tools": "Tools yang Digunakan",
+        "highlights": "Highlights",
+        "challenges": "Tantangan",
+        "filters": {
+            "all": "Semua",
+            "ongoing": "Sedang Berjalan",
+            "completed": "Selesai"
+        },
+        "sections": {
+            "missionBrief": "Misi Singkat",
+            "keyFeatures": "Fitur Utama",
+            "engineeringChronicles": "Kronik Rekayasa",
+            "visualGallery": "Galeri Visual",
+            "installation": "Instruksi Instalasi",
+            "projectAccess": "Akses Proyek",
+            "technologies": "Teknologi",
+            "contents": "Daftar Isi",
+            "moreProjects": "Proyek Lainnya",
+            "backToProjects": "Kembali ke Proyek",
+            "viewMore": "Lihat Lebih Banyak",
+            "viewLess": "Tampilkan Lebih Sedikit",
+            "solution": "Solusi",
+            "liveDemo": "Demo Langsung",
+            "sourceCode": "Kode Sumber"
+        },
+        "status": {
+            "ongoing": "Pengembangan Aktif",
+            "completed": "Proyek Selesai"
+        },
+        "metadata": {
+            "role": "Peran",
+            "timeline": "Waktu",
+            "team": "Tim",
+            "techStack": "Teknologi",
+            "roleValue": "Pengembang Full Stack",
+            "teamValue": "Individu",
+            "techStackValue": "{count} Teknologi"
+        }
+    },
+    "experience": {
+        "title": "Pengalaman",
+        "subtitle": "Perjalanan profesional dan perkembangan saya",
+        "showDetail": "Tampilkan Detail",
+        "hideDetail": "Sembunyikan Detail",
+        "tasks": "TUGAS",
+        "learned": "APA YANG SAYA PELAJARI",
+        "impact": "DAMPAK",
+        "present": "Sekarang",
+        "responsibilities": "Tanggung Jawab",
+        "skills": "Keahlian yang Digunakan",
+        "month": "bulan",
+        "months": "bulan",
+        "year": "tahun",
+        "years": "tahun",
+        "type": {
+            "full-time": "Penuh Waktu",
+            "part-time": "Paruh Waktu",
+            "internship": "Magang",
+            "freelance": "Freelance",
+            "contract": "Kontrak",
+            "apprenticeship": "Apprenticeship",
+            "volunteer": "Sukarelawan"
+        },
+        "filters": {
+            "all": "Semua",
+            "latest": "Terbaru",
+            "oldest": "Terlama",
+            "ongoing": "Sedang Berjalan"
+        },
+        "education": {
+            "title": "Pendidikan"
+        }
+    },
+    "expertise": {
+        "title": "Kapabilitas Inti",
+        "subtitle": "Spesialisasi dalam teknologi mutakhir yang mendukung pengalaman digital modern",
+        "dragHint": "Geser atau gulir untuk menjelajah"
+    },
+    "skills": {
+        "title": "Keahlian & Tools",
+        "subtitle": "Teknologi dan tools yang saya gunakan",
+        "hard": "Keahlian Teknis",
+        "soft": "Soft Skills",
+        "tools": "Tools & Software",
+        "level": {
+            "beginner": "Pemula",
+            "intermediate": "Menengah",
+            "advanced": "Mahir",
+            "expert": "Ahli"
+        }
+    },
+    "achievements": {
+        "title": "Pencapaian",
+        "subtitle": "Sertifikasi, penghargaan, dan milestone",
+        "viewCredential": "Lihat Kredensial",
+        "category": {
+            "certification": "Sertifikasi",
+            "award": "Penghargaan",
+            "publication": "Publikasi"
+        }
+    },
+    "contact": {
+        "title": "Hubungi Saya",
+        "subtitle": "Mari membangun sesuatu yang luar biasa bersama",
+        "form": {
+            "name": "Nama Anda",
+            "email": "Email Anda",
+            "subject": "Subjek",
+            "message": "Pesan Anda",
+            "messagePlaceholder": "Ceritakan tentang proyek Anda...",
+            "send": "Kirim Pesan",
+            "submit": "KIRIM PESAN",
+            "sending": "MENGIRIM...",
+            "sent": "TERKIRIM!",
+            "success": "Pesan berhasil dikirim!",
+            "error": "Terjadi kesalahan. Silakan coba lagi."
+        },
+        "social": {
+            "title": "Terhubung di Media Sosial"
+        },
+        "faq": {
+            "title": "Pertanyaan yang Sering Diajukan"
+        },
+        "info": {
+            "email": "Email",
+            "phone": "Telepon",
+            "location": "Lokasi",
+            "availability": "Terbuka untuk kesempatan"
+        },
+        "hero": {
+            "title": "MARI BICARA",
+            "subtitle": "Punya ide? Mari bangun sesuatu yang luar biasa bersama.",
+            "ticker": {
+                "build": "Mari Bangun Sesuatu yang Luar Biasa · ",
+                "freelance": "Tersedia untuk Freelance · "
+            }
+        },
+        "faqData": [
+            {
+                "q": "Apa bidang keahlian utama Anda?",
+                "a": "Sebagai mahasiswa Teknik Informatika di UIN Sunan Gunung Djati Bandung dan Junior Web Developer tersertifikasi BNSP, saya berspesialisasi dalam pengembangan aplikasi web (PHP, Next.js, TypeScript), Computer Vision & Machine Learning (Python, OpenCV), serta perancangan sistem informasi digital."
+            },
+            {
+                "q": "Apakah Anda tersedia untuk kolaborasi riset atau freelance?",
+                "a": "Tentu saja. Saat ini saya aktif dalam perkuliahan di UIN SGD dan kepengurusan CSSMoRA, serta sangat terbuka untuk proyek freelance, magang, maupun kolaborasi pengembangan software dan solusi AI terapan."
+            },
+            {
+                "q": "Apa tech stack tipikal Anda untuk produksi?",
+                "a": "Untuk aplikasi web modern, saya menggunakan Next.js, React, TypeScript, dan Tailwind CSS, serta PHP/MySQL untuk backend sistem informasi instansi. Untuk kebutuhan computer vision dan AI, saya menggunakan Python, OpenCV, MediaPipe, dan Flask."
+            },
+            {
+                "q": "Apakah Anda memiliki pengalaman dengan proyek enterprise atau lab?",
+                "a": "Ya, saya berpengalaman mengembangkan sistem pengarsipan surat untuk instansi pemerintah (KPU Kota Bogor) dan mengelola administrasi serta arsip digital organisasi kemahasiswaan tingkat universitas."
+            },
+            {
+                "q": "Bagaimana cara memulai kemitraan atau proyek?",
+                "a": "Cara paling efisien adalah menggunakan formulir kontak di atas atau menghubungi langsung via email di rlfiann26@gmail.com atau WhatsApp di +6285174351599. Saya siap merespons untuk mendiskusikan kebutuhan inisiatif Anda."
+            }
+        ]
+    },
+    "stats": {
+        "systemStatus": "Status Sistem: Analitik Aktif",
+        "portfolio": "Engineering Metrics",
+        "totalPulse": "Total Denyut",
+        "peakActivity": "Aktivitas Puncak",
+        "dailyAverage": "Rata-rata Harian",
+        "currentSprint": "Sprint Saat Ini",
+        "engageFlow": "Alur Keterlibatan",
+        "weeklyEffort": "Upaya Coding Mingguan",
+        "processSpeed": "Kecepatan Proses",
+        "avgPerf": "Performa Rata-rata",
+        "latency": "LATENSI: 14MS",
+        "system": "SISTEM: DARWIN_X64_STABIL",
+        "scanning": "MEMINDAI_SUMBER_DAYA_LANGSUNG",
+        "engineering": "REKAYASA",
+        "metrics": "METRIK",
+        "analyticsSub": "ANALITIK / INFRASTRUKTUR / DATA PERFORMA",
+        "statusOnline": "STATUS: ONLINE",
+        "loadStable": "BEBAN_SISTEM: STABIL"
+    },
+    "projectHeader": {
+        "title": "Merancang Realitas Digital",
+        "subtitle": "Pameran kurasi inovasi teknis dan rekayasa kreatif. Menjelajahi batas-batas <span class='font-bold text-foreground'>Kecerdasan Buatan</span>, Blockchain, Data, dan pengalaman Web Imersif."
+    },
+    "footer": {
+        "copyright": "Hak cipta dilindungi.",
+        "madeWith": "Dibuat dengan",
+        "more": "Lainnya",
+        "marquee": [
+            "Terbuka untuk Peluang",
+            "Pengembangan Frontend",
+            "Arsitektur Backend",
+            "Desain UI/UX",
+            "Coding Kreatif",
+            "Optimasi Sistem"
+        ],
+        "cta": {
+            "title": "Mari Bekerja",
+            "titleHighlight": "Bersama",
+            "subtitle": "Punya proyek? Mari bangun sesuatu yang luar biasa yang memecahkan masalah nyata."
+        },
+        "links": "TAUTAN",
+        "socials": "SOSIAL",
+        "localTime": "WAKTU LOKAL",
+        "version": "VERSI",
+        "versionEdition": "2026 © Edition"
+    },
+    "ctaSection": {
+        "title": "Mari Membangun Sesuatu yang",
+        "together": "Bersama",
+        "subtitle": "Terbuka untuk kolaborasi strategis dalam pengembangan sistem berbasis AI dan rekayasa full stack yang skalabel. Mari kita transformasikan ide ambisius menjadi solusi siap produksi.",
+        "start": "Hire Me",
+        "work": "View My Resume",
+        "words": {
+            "amazing": "Luar Biasa",
+            "innovative": "Inovatif",
+            "intelligent": "Cerdas",
+            "creative": "Kreatif"
+        },
+        "ribbon1": "Next.js • React • Python • PyTorch • Pandas • TypeScript • Node.js • Scikit-Learn • TensorFlow • SQL",
+        "ribbon2": "Software Engineer • AI Engineer • Data Scientist • Data Analyst • Machine Learning Engineer • Backend Developer • Full Stack Engineer • NLP Engineer • Data Engineer • Web Developer"
+    },
+    "common": {
+        "loading": "Memuat...",
+        "error": "Terjadi kesalahan",
+        "notFound": "Halaman tidak ditemukan",
+        "backHome": "Kembali ke Beranda",
+        "viewMore": "Lihat Selengkapnya",
+        "readMore": "Baca Selengkapnya",
+        "close": "Tutup",
+        "download": "Unduh",
+        "share": "Bagikan",
+        "scrollAudit": "Gulir untuk Menjelajah"
+    },
+    "technical": {
+        "github": {
+            "title": "Kontribusi GitHub",
+            "description": "Aktivitas GitHub saya selama setahun terakhir.",
+            "total": "Total",
+            "thisWeek": "Minggu Ini",
+            "best": "Terbaik",
+            "average": "Rata-rata",
+            "less": "Sedikit",
+            "more": "Banyak"
+        },
+        "wakatime": {
+            "title": "Statistik WakaTime",
+            "description": "Aktivitas coding selama 7 hari terakhir.",
+            "lastUpdate": "Pembaruan Terakhir",
+            "startDate": "Tanggal Mulai",
+            "endDate": "Tanggal Selesai",
+            "dailyAverage": "Rata-rata Harian",
+            "totalWeek": "Total Minggu Ini",
+            "bestDay": "Hari Terbaik",
+            "totalSince": "Total Sejak Bergabung",
+            "topLanguages": "Bahasa Teratas"
+        }
+    },
+    "blog": {
+        "title": "Pemikiran & Eksplorasi",
+        "subtitle": "Menjembatani kesenjangan antara kompleksitas teknis dan implementasi praktis. Kumpulan wawasan tentang AI, Web3, dan Software Engineering.",
+        "sectionBadge": "Digital Archive",
+        "search": "Cari artikel...",
+        "readTime": "menit baca",
+        "readMore": "Baca Artikel",
+        "back": "Kembali ke Blog",
+        "noResults": "Tidak ada artikel ditemukan",
+        "categories": {
+            "applied-ai": "Applied AI",
+            "software-development": "Software Dev",
+            "about-me": "About Me",
+            "more": "More"
+        }
+    },
+    "gallery": {
+        "title": "Arsip Visual",
+        "subtitle": "Koleksi kurasi highlight proyek, dokumentasi teknis, dan eksplorasi visual kreatif.",
+        "filter": {
+            "all": "Semua Media",
+            "image": "Foto",
+            "video": "Video"
+        },
+        "viewMedia": "Lihat Media"
+    },
+    "chatbot": {
+        "title": "Asisten AI",
+        "subtitle": "Tanya saya tentang Rio Alfian",
+        "placeholder": "Ketik pesan...",
+        "greeting": "Halo! Saya asisten AI untuk **{name}**. 👋\n\nSaya bisa menjawab pertanyaan seputar:\n- Skill & keahlian teknis\n- Project dan karya\n- Pengalaman kerja\n- Pendidikan\n- Dan info lainnya!\n\nAda yang ingin kamu tanyakan?",
+        "suggestions": [
+            "Apa keahlian utama kamu?",
+            "Ceritakan project terbaik kamu",
+            "Apa pengalaman kerja kamu?",
+            "Skill AI apa yang kamu kuasai?"
+        ],
+        "error": "Terjadi kesalahan. Silakan coba lagi.",
+        "invalidResponse": "Respons tidak valid dari server.",
+        "unknownError": "Terjadi kesalahan yang tidak diketahui.",
+        "retry": "Coba lagi",
+        "inputHint": "Enter untuk kirim, Shift+Enter untuk baris baru",
+        "close": "Tutup chat"
+    }
+}
